@@ -1,0 +1,15 @@
+{
+  "upstream": "https",
+  "module_id": "deep-filter",
+  "module_name": "//github.com/Rikorose/DeepFilterNet:DeepFilter 音频降噪",
+  "module_version": "0.5.6",
+  "adapted_from": "https://github.com/PegionFish/EntryPoint",
+  "entrypoint_commit": "d74d40f1",
+  "synced_at": "2026-08-26",
+  "models": [
+    "df3"
+  ],
+  "module_ids": [
+    "deep-filter"
+  ]
+}
