@@ -4,6 +4,7 @@
 [DeepFilter 音频降噪](https://github.com/Rikorose/DeepFilterNet) 的适配层镜像，反向同步自主仓库。
 
 - 同步自: https://github.com/PegionFish/EntryPoint（source commit: `d74d40f1`，2026-08-26）
+- GitHub 插件 repo: https://github.com/PegionFish/EntryPoint_DeepFilterNet
 - 上游: https://github.com/Rikorose/DeepFilterNet
 - 主仓库对应目录: modules/deep-filter
 - 同步工具: scripts/sync-model-repos.sh
@@ -25,7 +26,6 @@
 # 从主仓库刷新
 > /home/bob/EntryPoint/scripts/sync-model-repos.sh --only deep-filter
 
-# 推送 GitHub（origin 自建）
-git remote add origin git@github.com:<you>/deep-filter.git
+# 推送 GitHub
 git push -u origin main
 ```
